@@ -1,0 +1,4 @@
+E:\Erasoft\Task3\task3\obj\Debug\net8.0\task3.GeneratedMSBuildEditorConfig.editorconfig
+E:\Erasoft\Task3\task3\obj\Debug\net8.0\task3.AssemblyInfoInputs.cache
+E:\Erasoft\Task3\task3\obj\Debug\net8.0\task3.AssemblyInfo.cs
+E:\Erasoft\Task3\task3\obj\Debug\net8.0\task3.csproj.CoreCompileInputs.cache
